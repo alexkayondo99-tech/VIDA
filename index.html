@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIDA | Luxury Beauty</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f8f6f1;color:#24221f}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;background:#171614;color:white}
+.logo{font-size:29px;letter-spacing:7px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:25px;font-size:13px}
+.hero{padding:100px 8%;background:#e9e3d9;min-height:430px}
+.hero small{letter-spacing:4px;color:#947b57}
+.hero h1{font-family:Georgia,serif;font-size:65px;font-weight:normal;margin:25px 0;max-width:650px}
+.hero p{color:#625c53;line-height:1.8;max-width:450px}
+.btn{display:inline-block;margin-top:30px;padding:16px 30px;background:#24221f;color:white;text-decoration:none;letter-spacing:2px;font-size:12px}
+section{padding:65px 8%}
+.heading{text-align:center;font-family:Georgia,serif;font-size:38px;font-weight:normal;margin-bottom:15px}
+.sub{text-align:center;color:#777;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:35px 25px;min-height:170px;border:1px solid #e9e4dc}
+.card h3{font-family:Georgia,serif;font-size:23px;font-weight:normal;margin-bottom:15px}
+.card p{color:#777;line-height:1.7;font-size:14px}
+footer{background:#171614;color:white;text-align:center;padding:40px;letter-spacing:3px}
+@media(max-width:700px){
+header{padding:20px 5%;flex-direction:column;gap:18px}
+nav a{margin:0 8px;font-size:11px}
+.hero{padding:75px 7%}
+.hero h1{font-size:43px}
+.grid{grid-template-columns:1fr}
+section{padding:50px 7%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">VIDA</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#discover">DISCOVER</a>
+<a href="#services">SERVICES</a>
+<a href="#about">ABOUT</a>
+</nav>
+</header>
+<main>
+<div class="hero" id="home">
+<small>THE ART OF BEAUTY</small>
+<h1>Discover Your Beauty. Define Your Style.</h1>
+<p>Explore exceptional beauty professionals, discover inspiring designs and experience beauty in a new way.</p>
+<a href="#discover" class="btn">EXPLORE VIDA</a>
+</div>
+<section id="discover">
+<h2 class="heading">Discover VIDA</h2>
+<p class="sub">A new world of beauty and creativity.</p>
+<div class="grid">
+<div class="card"><h3>Beauty Professionals</h3><p>Discover talented beauty professionals and their work.</p></div>
+<div class="card"><h3>Beautiful Designs</h3><p>Explore creative nail, hair and beauty inspiration.</p></div>
+<div class="card"><h3>Appointments</h3><p>Find your professional and book your next appointment.</p></div>
+</div>
+</section>
+<section id="services">
+<h2 class="heading">The VIDA Experience</h2>
+<p class="sub">Everything beauty, in one destination.</p>
+<div class="grid">
+<div class="card"><h3>Learn</h3><p>Discover beauty skills and professional lessons.</p></div>
+<div class="card"><h3>Shop</h3><p>Explore beauty products and professional supplies.</p></div>
+<div class="card"><h3>Connect</h3><p>Connect with beauty professionals and creators.</p></div>
+</div>
+</section>
+<section id="about">
+<h2 class="heading">Welcome to VIDA</h2>
+<p class="sub">Discover. Connect. Experience Beauty.</p>
+</section>
+</main>
+<footer>VIDA — THE ART OF BEAUTY</footer>
+</body>
+</html>
